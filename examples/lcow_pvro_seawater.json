@@ -1,0 +1,12 @@
+{
+  "_note": "Illustrative example. Cost figures are assumptions defined in generate_example_data.py, not market data.",
+  "capex_usd": 3388.0,
+  "discount_rate": 0.08,
+  "lifetime_years": 20.0,
+  "annual_om_usd": 169.4,
+  "annual_energy_kwh": 1008.09,
+  "energy_price_usd_per_kwh": 0.0,
+  "annual_replacement_usd": 89.96,
+  "daily_production_m3": 1.0,
+  "availability": 0.9
+}

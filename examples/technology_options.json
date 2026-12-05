@@ -1,0 +1,88 @@
+{
+  "_note": "Example decision matrix. Values marked 'computed' come from running the solardesal tools on the synthetic example data with illustrative cost assumptions; scores and weights are illustrative. Not a technology recommendation.",
+  "criteria": [
+    {
+      "name": "lcow_usd_per_m3",
+      "direction": "cost",
+      "weight": 0.35,
+      "description": "Levelised cost of water, USD/m3"
+    },
+    {
+      "name": "capex_usd_per_m3_day",
+      "direction": "cost",
+      "weight": 0.2,
+      "description": "Capital cost per m3/day of capacity, USD"
+    },
+    {
+      "name": "collector_area_m2_per_m3_day",
+      "direction": "cost",
+      "weight": 0.15,
+      "description": "Still basin area or PV array area per m3/day of capacity, m2"
+    },
+    {
+      "name": "electrical_sec_kwh_per_m3",
+      "direction": "cost",
+      "weight": 0.1,
+      "description": "Electrical specific energy consumption, kWh/m3"
+    },
+    {
+      "name": "operational_simplicity_score",
+      "direction": "benefit",
+      "weight": 0.2,
+      "description": "Subjective 1-5 score, 5 = simplest to operate"
+    }
+  ],
+  "options": [
+    {
+      "name": "passive_solar_still",
+      "values": {
+        "lcow_usd_per_m3": 12.647,
+        "capex_usd_per_m3_day": 26490.7,
+        "collector_area_m2_per_m3_day": 176.6,
+        "electrical_sec_kwh_per_m3": 0.0,
+        "operational_simplicity_score": 5
+      },
+      "sources": {
+        "lcow_usd_per_m3": "computed by the lcow tool from illustrative cost assumptions",
+        "capex_usd_per_m3_day": "still area x illustrative cost per m2",
+        "collector_area_m2_per_m3_day": "computed by the still tool on weather_synthetic_week.csv (default parameters)",
+        "electrical_sec_kwh_per_m3": "passive device, no electrical input modelled",
+        "operational_simplicity_score": "illustrative judgement"
+      }
+    },
+    {
+      "name": "pv_ro_seawater",
+      "values": {
+        "lcow_usd_per_m3": 1.84,
+        "capex_usd_per_m3_day": 3388.0,
+        "collector_area_m2_per_m3_day": 4.09,
+        "electrical_sec_kwh_per_m3": 3.069,
+        "operational_simplicity_score": 2
+      },
+      "sources": {
+        "lcow_usd_per_m3": "computed by the lcow tool from illustrative cost assumptions",
+        "capex_usd_per_m3_day": "pvro sizing x illustrative unit costs",
+        "collector_area_m2_per_m3_day": "computed by the pvro tool from pvro_seawater.json",
+        "electrical_sec_kwh_per_m3": "computed by the pvro tool from pvro_seawater.json",
+        "operational_simplicity_score": "illustrative judgement"
+      }
+    },
+    {
+      "name": "pv_ro_brackish",
+      "values": {
+        "lcow_usd_per_m3": 1.261,
+        "capex_usd_per_m3_day": 2458.8,
+        "collector_area_m2_per_m3_day": 1.11,
+        "electrical_sec_kwh_per_m3": 0.833,
+        "operational_simplicity_score": 3
+      },
+      "sources": {
+        "lcow_usd_per_m3": "computed by the lcow tool from illustrative cost assumptions",
+        "capex_usd_per_m3_day": "pvro sizing x illustrative unit costs",
+        "collector_area_m2_per_m3_day": "computed by the pvro tool from pvro_brackish.json",
+        "electrical_sec_kwh_per_m3": "computed by the pvro tool from pvro_brackish.json",
+        "operational_simplicity_score": "illustrative judgement"
+      }
+    }
+  ]
+}
