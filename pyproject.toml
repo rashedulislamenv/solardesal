@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solardesal"
+version = "0.1.0"
+description = "Screening toolkit for solar-powered desalination: solar-still simulation, PV-RO sizing, levelised cost of water and multi-criteria comparison."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Md. Rashedul Islam" }]
+keywords = ["desalination", "solar still", "reverse osmosis", "photovoltaics", "LCOW", "TOPSIS"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+]
+
+[project.scripts]
+solardesal = "solardesal.cli:main"
+solardesal-still = "solardesal.cli:main_still"
+solardesal-pvro = "solardesal.cli:main_pvro"
+solardesal-lcow = "solardesal.cli:main_lcow"
+solardesal-compare = "solardesal.cli:main_compare"
+
+[tool.setuptools]
+packages = ["solardesal"]

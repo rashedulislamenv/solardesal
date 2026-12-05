@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "solardesal: screening toolkit for solar-powered desalination"
+abstract: >-
+  Python toolkit for screening-level analysis of solar-powered desalination:
+  transient lumped-parameter simulation of a passive basin solar still, sizing
+  of photovoltaic-powered reverse osmosis, levelised cost of water with
+  sensitivity analysis, and weighted-sum/TOPSIS comparison of options. It is an
+  independent open toolkit on the topics of the publications listed under
+  references; it is not the code or data used in those publications.
+type: software
+authors:
+  - family-names: Islam
+    given-names: "Md. Rashedul"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+keywords:
+  - desalination
+  - solar still
+  - reverse osmosis
+  - photovoltaics
+  - levelised cost of water
+  - TOPSIS
+references:
+  - type: article
+    title: "Sustainable Water Purification Techniques: A Review of Solar-Based Desalination Methods"
+    authors:
+      - family-names: Islam
+        given-names: "M. R."
+      - family-names: Abid
+        given-names: "A. A."
+      - family-names: Islam
+        given-names: "M. M."
+      - family-names: Hasan
+        given-names: "M. D. M."
+    journal: "Frontiers in Applied Engineering and Technology"
+    volume: 1
+    issue: 1
+    start: 59
+    end: 83
+    year: 2024
+  - type: article
+    title: "AI-Driven Water Purification Model Implementation in Smart Cities: Real-Time Solar Desalination and Effluent Treatment"
+    authors:
+      - family-names: Islam
+        given-names: "M. R."
+    journal: "International Journal of Business and Economics Insights"
+    volume: 5
+    issue: 3
+    start: 270
+    end: 293
+    year: 2025
